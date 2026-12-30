@@ -4,19 +4,17 @@ Windows 10/11용 오리지널 레이싱 게임입니다.
 
 1987년 *Test Drive*의 분위기를 참고하여 새로 만든 **완전히 독창적인** 작품이며, 원작과는 무관합니다.
 
-## 특징
+## 빌드 (GitHub Actions / 로컬)
 
-- 순수 .NET Framework + GDI+ (외부 라이브러리 없음)
-- Windows 기본 컴파일러(`csc.exe`)만으로 빌드 가능
-- 소프트웨어 렌더링 + OPL3 스타일 FM 합성 사운드
-- 운전석 / 외부 시점(V키) 전환
-- 수동·자동 변속, 날씨 시스템, 경적 등
+### GitHub Actions (Hosted Runner)
+- `windows-latest` 러너에서 자동 빌드됩니다.
+- Actions 탭에서 워크플로를 실행하거나, push 시 자동 실행됩니다.
+- 빌드 결과물(`CliffDrive.exe`)은 Artifacts에서 다운로드할 수 있습니다.
 
-## 실행 방법
-
-1. 저장소의 소스 또는 배포 ZIP을 받습니다.
-2. `build.bat`을 더블클릭합니다.
-3. `CliffDrive.exe`가 생성되고 실행됩니다.
+### 로컬 (Windows)
+1. `CliffDrive` 폴더의 `build.bat`을 더블클릭합니다.
+2. Windows 기본 .NET Framework 컴파일러(`csc.exe`)로 빌드됩니다.
+3. `CliffDrive.exe`가 생성됩니다.
 
 > Visual Studio나 추가 SDK 설치가 필요 없습니다.
 
